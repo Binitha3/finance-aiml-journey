@@ -1,0 +1,3 @@
+### Week 1 (Dec 1 – Dec 6, 2026)
+- **Did:** Set up GitHub (`finance-aiml-journey`) and updated my LinkedIn headline; completed Kaggle Pandas Lessons 1–3 and committed a sample loan CSV cleaning script; completed Basic & Intermediate SQL (`SELECT`, `WHERE`, `ORDER BY`, `JOIN`, `GROUP BY`); solved LeetCode 217, 242, and 1; read Zerodha Varsity Module 1 (Chapters 1–3).
+- **Learned:** How hash sets and hash maps reduce lookup time from O(n^2) to O(n), how `JOIN` and `GROUP BY` summarize multi-table records, and how stock market participants and regulators operate in India.
